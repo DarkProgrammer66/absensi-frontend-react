@@ -16,6 +16,7 @@ import Images from "@/pages/others/ui-elements/images";
 import Videos from "@/pages/others/ui-elements/videos";
 import "flatpickr/dist/flatpickr.css";
 import { Route, Routes } from "react-router";
+import AbsensiSiswa from "@/pages/AbsensiSiswa";
 
 export default function App() {
   return (
@@ -28,6 +29,7 @@ export default function App() {
         <Route path="/profile" element={<ProfilePage />} />
         <Route path="/calendar" element={<CalendarPage />} />
         <Route path="/blank" element={<BlankPage />} />
+        <Route path="/attendance" element={<AbsensiSiswa />} />
 
         {/* Forms */}
         <Route path="/form-elements" element={<FormElementsPage />} />

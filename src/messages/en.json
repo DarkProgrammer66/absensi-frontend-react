@@ -22,6 +22,7 @@
       "pro": "pro"
     },
     "items": {
+      "attendance": "Attendance",
       "dashboard": "Dashboard",
       "ecommerceHome": "Ecommerce",
       "analytics": "Analytics",

@@ -13,6 +13,12 @@ import type { NavItem } from "./types";
 
 export const navItems: NavItem[] = [
   {
+    icon: <CalendarIcon className="size-6" />,
+    key: "attendance",
+    path: "/attendance",
+  },
+  // TODO: lanjutkan buat tombol untuk absensi jadi by button untuk ke page tersebut
+  {
     icon: <LayoutGridIcon className="size-6" />,
     key: "dashboard",
     subItems: [{ key: "ecommerceHome", path: "/" }],
